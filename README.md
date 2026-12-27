@@ -2,7 +2,15 @@
 
 A plugin for [Obsidian](https://obsidian.md) that works out how many days a battery or power station lasts at a campsite. Write the plan in the note of your trip and the table updates as you edit.
 
-## Use
+## Installation
+
+1. In Obsidian open **Settings → Community plugins** and turn community plugins on.
+2. Choose **Browse**, search for **Camp Power Planner** and select **Install**.
+3. Select **Enable**.
+
+To install it by hand, download `main.js`, `manifest.json` and `styles.css` from the latest release into `.obsidian/plugins/camp-power-planner/` in your vault and enable the plugin.
+
+## Usage
 
 Run the command **Insert a power plan**, or type a `camp-power` code block:
 
