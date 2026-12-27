@@ -1,0 +1,10 @@
+{
+	"id": "camp-power-planner",
+	"name": "Camp Power Planner",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.0",
+	"description": "Work out how many days a battery or power station lasts on a camping trip, from a simple list of appliances and solar input.",
+	"author": "Justas Arbatauskis",
+	"authorUrl": "https://aktyviam.lt/",
+	"isDesktopOnly": false
+}

@@ -1,0 +1,23 @@
+.camp-power-table {
+	width: 100%;
+}
+
+.camp-power-total {
+	font-weight: var(--font-semibold);
+}
+
+.camp-power-result {
+	margin-top: var(--size-4-2);
+	padding: var(--size-4-2) var(--size-4-3);
+	border-radius: var(--radius-s);
+	background-color: var(--background-secondary);
+	border-inline-start: 3px solid var(--color-green);
+}
+
+.camp-power-result.is-short {
+	border-inline-start-color: var(--color-orange);
+}
+
+.camp-power-error {
+	color: var(--text-error);
+}

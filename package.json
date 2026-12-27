@@ -1,0 +1,22 @@
+{
+	"name": "obsidian-camp-power",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"description": "Work out how many days a battery or power station lasts on a camping trip, from a simple list of appliances and solar input.",
+	"license": "MIT",
+	"scripts": {
+		"build": "tsc --noEmit && esbuild src/main.ts --bundle --external:obsidian --format=cjs --target=es2021 --charset=utf8 --minify-syntax --outfile=main.js",
+		"test": "esbuild src/plan.ts --bundle --format=esm --outfile=build/plan.mjs && node --test tests/*.test.mjs",
+		"lint": "eslint src"
+	},
+	"devDependencies": {
+		"esbuild": "^0.28.2",
+		"eslint": "^9.39.5",
+		"eslint-plugin-obsidianmd": "^0.6.0",
+		"obsidian": "^1.16.0",
+		"tslib": "^2.9.1",
+		"typescript": "^5.9.3",
+		"typescript-eslint": "^8.77.0"
+	}
+}
